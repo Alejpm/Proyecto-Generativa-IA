@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Generador de Banner IA</title>
+<style>
+body { font-family: Arial; background:#111; color:white; text-align:center; }
+form { margin:20px auto; width:400px; background:#222; padding:20px; border-radius:10px; }
+input, select { width:100%; margin:8px 0; padding:8px; border-radius:5px; border:none; }
+button { background:#00aaff; color:white; padding:10px; border:none; border-radius:5px; cursor:pointer; }
+button:hover { background:#0088cc; }
+</style>
+</head>
+<body>
+
+<h1>🎨 Generador de Banner IA</h1>
+
+<form method="POST" action="generate.php">
+    <label>Plataforma</label>
+    <select name="platform">
+        <option value="youtube">YouTube (2560x1440)</option>
+        <option value="x">X (1500x500)</option>
+    </select>
+
+    <label>Tema</label>
+    <input type="text" name="theme" required>
+
+    <label>Estilo</label>
+    <select name="style">
+        <option>futurista</option>
+        <option>minimalista</option>
+        <option>retro</option>
+        <option>cyberpunk</option>
+    </select>
+
+    <label>Colores</label>
+    <input type="text" name="colors">
+
+    <label>Texto principal</label>
+    <input type="text" name="main_text">
+
+    <button type="submit">Generar Banner</button>
+</form>
+
+<p><a href="admin.php" style="color:#00aaff;">Ver banners generados</a></p>
+
+</body>
+</html>
+
