@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Generador IA - Banners</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    min-height: 100vh;
+    background: radial-gradient(circle at 20% 30%, #1e3c72, #0f2027 60%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+}
+
+.container {
+    width: 100%;
+    max-width: 600px;
+    padding: 40px;
+    background: rgba(255,255,255,0.08);
+    backdrop-filter: blur(20px);
+    border-radius: 20px;
+    box-shadow: 0 0 40px rgba(0,255,255,0.2);
+}
+
+h1 {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 28px;
+    text-align: center;
+    margin-bottom: 30px;
+    letter-spacing: 2px;
+}
+
+label {
+    font-size: 14px;
+    opacity: 0.8;
+    display: block;
+    margin-top: 15px;
+}
+
+input, select {
+    width: 100%;
+    padding: 12px;
+    margin-top: 6px;
+    border-radius: 8px;
+    border: none;
+    outline: none;
+    font-size: 14px;
+    background: rgba(255,255,255,0.15);
+    color: white;
+}
+
+input::placeholder {
+    color: rgba(255,255,255,0.6);
+}
+
+select option {
+    color: black;
+}
+
+button {
+    margin-top: 25px;
+    width: 100%;
+    padding: 14px;
+    font-size: 16px;
+    font-weight: 600;
+    background: linear-gradient(90deg, #00c6ff, #0072ff);
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    color: white;
+    transition: 0.3s ease;
+}
+
+button:hover {
+    box-shadow: 0 0 20px #00c6ff;
+    transform: translateY(-2px);
+}
+
+.preview-box {
+    margin-top: 20px;
+    padding: 15px;
+    border-radius: 10px;
+    background: rgba(0,0,0,0.3);
+    font-size: 13px;
+    line-height: 1.5;
+    opacity: 0.8;
+}
+
+.footer {
+    margin-top: 25px;
+    text-align: center;
+    font-size: 12px;
+    opacity: 0.5;
+}
+</style>
+</head>
+<body>
+
+<div class="container">
+
+    <h1>⚡ GENERADOR DE BANNERS IA</h1>
+
+    <form method="POST" action="generate.php">
+
+        <label>Plataforma</label>
+        <select name="platform">
+            <option value="youtube">YouTube (2560x1440)</option>
+            <option value="x">X (1500x500)</option>
+        </select>
+
+        <label>Tema</label>
+        <input type="text" name="theme" placeholder="Ej: Inteligencia Artificial" required>
+
+        <label>Estilo</label>
+        <select name="style">
+            <option>futurista</option>
+            <option>minimalista</option>
+            <option>retro</option>
+            <option>cyberpunk</option>
+            <option>corporativo</option>
+        </select>
+
+        <label>Paleta de colores</label>
+        <input type="text" name="colors" placeholder="Ej: azul eléctrico, negro">
+
+        <label>Texto principal</label>
+        <input type="text" name="main_text" placeholder="Ej: IA con Alejandro">
+
+        <button type="submit">🚀 Generar Banner</button>
+
+    </form>
+
+    <div class="preview-box">
+        El sistema generará una imagen con Stable Diffusion local usando tu GPU.
+        <br>
+        Resolución final adaptada automáticamente según plataforma.
+    </div>
+
+    <div class="footer">
+        Proyecto IA Generativa · Segundo Curso
+    </div>
+
+</div>
+
+</body>
+</html>
+

@@ -1,0 +1,10 @@
+CREATE TABLE banners (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    filename VARCHAR(255),
+    platform VARCHAR(50),
+    theme VARCHAR(255),
+    style VARCHAR(100),
+    colors VARCHAR(255),
+    text_main VARCHAR(255),
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
